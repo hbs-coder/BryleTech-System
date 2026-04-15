@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mainframe - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="tech-bg" style="display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 100vh; overflow: hidden;">
+    
+    <header class="main-header" style="text-align: center; padding-top: 20px;">
+        <div class="logo-container" style="display: flex; flex-direction: column; align-items: center; gap: 5px;">
+            <img src="Picture/logo.png" alt="Logo" style="width: 70px;">
+            <div class="tech-logo neon-text-blue" style="font-size: 1.5rem; font-weight: bold;">ICpEP.se</div>
+        </div>
+        <div class="nav-brand neon-text-blue" style="font-size: 1.2rem; margin-top: 10px;">
+            SYSTEM OPERATOR: <span id="userDisplay" class="neon-text-white">---</span>
+        </div>
+    </header>
+
+    <main class="centered-layout" style="flex-grow: 1; display: flex; align-items: center; justify-content: center; width: 100%;">
+        <div class="dashboard-panel" style="text-align: center; max-width: 800px; width: 90%;">
+            <div class="glow-line red"></div>
+            
+            <div class="header-main">
+                <h2 class="neon-text-blue">INSTITUTE OF COMPUTER ENGINEERS OF THE PHILIPPINES, INC.</h2>
+                <p class="tagline" style="letter-spacing: 2px;">LABORATORY B INVENTORY MANAGEMENT</p>
+            </div>
+
+            <div class="nav-grid" style="display: flex; gap: 20px; justify-content: center; margin-top: 30px; flex-wrap: wrap;">
+                <button class="nav-box btn-blue" onclick="location.href='inventory.html'" style="flex: 1; min-width: 200px; padding: 30px;">
+                    <i class="fa-solid fa-microchip" style="font-size: 2rem; margin-bottom: 10px;"></i><br>
+                    <span>STATION CONTROL (INVENTORY)</span>
+                </button>
+                
+                <button class="nav-box btn-red" onclick="location.href='history.html'" style="flex: 1; min-width: 200px; padding: 30px;">
+                    <i class="fa-solid fa-database" style="font-size: 2rem; margin-bottom: 10px;"></i><br>
+                    <span>ARCHIVE CORES (HISTORY)</span>
+                </button>
+            </div>	
+
+            <div style="margin-top: 40px;">
+                <button class="tech-btn btn-white" onclick="manualLogout()" style="padding: 10px 40px; font-size: 0.9rem;">
+                    TERMINATE UPLINK (LOGOUT)
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer" style="background: rgba(0,0,0,0.5); padding: 5px 0; border-top: 1px solid var(--glass-border); text-align: center;">
+		<p>© 2026 LAB B INVENTORY SYSTEM | <span class="neon-text-red">BryleTech Organization</span></p>
+	</footer>
+
+    <script src="script.js"></script>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const user = sessionStorage.getItem('currentUser');
+            if (user) {
+                document.getElementById('userDisplay').innerText = user.toUpperCase();
+            }
+        });
+    </script>
+</body>
+</html>

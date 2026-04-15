@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ICpEP.se - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="tech-bg centered-layout">
+    <div class="tech-card" style="width: 400px; text-align: center;">
+        <div class="glow-line blue"></div>
+        <div class="logo-container" style="padding-top: 20px;">
+            <img src="Picture/logo.png" alt="Logo" style="width: 80px; margin-bottom: 5px;">
+            <div class="tech-logo neon-text-blue" style="font-size: 2rem; font-weight: bold;">ICpEP.se</div>
+        </div>
+        <div class="header-section" style="margin-bottom: 20px;">
+            <h2 class="neon-text-blue">SYSTEM SECURE ACCESS</h2>
+        </div>
+        <h1 class="neon-text-red" style="font-size: 1.2rem; margin-bottom: 20px;">LAB B INVENTORY</h1>
+        <form id="loginForm">
+            <div class="input-container" style="width: 100%; margin-bottom: 15px;">
+                <input type="text" id="loginUser" placeholder="USERNAME / STUDENT ID" required style="width: 100%; display: block;">
+            </div>
+            <div class="input-container" style="width: 100%; margin-bottom: 20px; position: relative;">
+                <input type="password" id="loginPass" placeholder="ACCESS KEY" required style="width: 100%; display: block; padding-right: 40px;">
+                <i class="fa-solid fa-eye" onclick="toggleVisibility('loginPass', this)" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--tech-blue);"></i>
+            </div>
+            <div style="display: flex; justify-content: center;">
+                <button type="submit" class="tech-btn btn-blue" style="width: 80%;">INITIALIZE LOGIN</button>
+            </div>
+            <div style="text-align: center; margin-top: 15px;">
+                <a href="signup.html" class="neon-text-red" style="text-decoration: none; font-size: 0.8rem;">CREATE ACCOUNT</a 
+            </div>
+			<div style="text-align: center; margin-top: 15px;">
+				<a href="index.html" class="neon-text-blue" style="text-decoration: none; font-size: 0.8rem;">GO BACK</a>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

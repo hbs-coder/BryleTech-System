@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab B - Records</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+</head>
+<body class="tech-bg">
+    <div class="tech-card" style="width:95%; margin:20px auto;">
+        <h1 class="neon-text-blue">ARCHIVED LOGS</h1>
+        
+        <div style="display:flex; gap:10px; margin-bottom:20px; align-items: center; flex-wrap: wrap;">
+            <input type="text" id="historySearch" placeholder="SEARCH DATE..." onkeyup="filterHistory()" style="flex-grow:1;">
+            <button class="tech-btn btn-blue" onclick="location.href='inventory.html'">INVENTORY</button>
+            <button class="tech-btn btn-blue" onclick="location.href='dashboard.html'">DASHBOARD</button>
+			<button class="tech-btn btn-red" onclick="manualLogout()">LOG OUT</button>
+        </div>
+
+        <table class="tech-table">
+            <thead>
+                <tr>
+                    <th>LOG DATE</th>
+                    <th>STATION COUNT</th>
+                    <th>STATUS SUMMARY</th>
+                    <th>ACTIONS</th>
+                </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+        </table>
+	</div>
+	<footer class="main-footer" style="
+		background: rgba(0,0,0,0.5); 
+		padding: 2px 0; 
+		margin: 2px; 
+		border-top: 1px solid var(--glass-border); 
+		text-align: center; 
+		position: fixed; 
+		bottom: 0; 
+		left: 0; 
+		right: 0; 
+		width: calc(100% - 30px);
+		z-index: 1000;">
+		<p><span class="neon-text-blue">© 2026 LAB B INVENTORY SYSTEM</span> <span class="neon-text-white">|</span> <span class="neon-text-red">BryleTech Organization</span></p>
+	</footer>
+	
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

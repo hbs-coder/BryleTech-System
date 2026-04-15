@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab B Inventory System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+		section {
+			scroll-margin-top: 80px;
+		}
+
+		html {
+			scroll-behavior: smooth;
+		}
+		
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("blue.png");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .travel-log-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        .about-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .about-item img {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid var(--tech-blue);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .about-item { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body class="tech-bg">
+
+    <header class="main-header" style="position: fixed; top: 0; width: 100%; background: rgba(6, 7, 13, 0.95); z-index: 1000; border-bottom: 1px solid var(--tech-blue); height: 70px; display: flex; align-items: center;">
+		<nav style="display: flex; justify-content: space-between; align-items: center; width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 50px;">
+			
+			<div class="logo-group" style="display: flex; align-items: center; gap: 15px;">
+				<a href="index.html" title="Logo" style="display: flex; align-items: center;">
+					<img src="Picture/CETlogo2.png" alt="BryleTech Logo" style="height: 50px; width: auto; display: block;">
+				</a>
+				<div class="tech-logo neon-text-blue" style="font-size: 1.3rem; font-weight: bold; white-space: nowrap;">
+					LAB B INVENTORY SYSTEM
+				</div>
+			</div>
+			
+			<div style="display: flex; gap: 25px; align-items: center;">
+				<a href="#home" class="neon-text-blue" style="text-decoration: none; font-size: 0.9rem; font-weight: bold;">HOME</a>
+				<a href="#about" class="neon-text-blue" style="text-decoration: none; font-size: 0.9rem; font-weight: bold;">ABOUT</a>
+				<a href="#attractions" class="neon-text-blue" style="text-decoration: none; font-size: 0.9rem; font-weight: bold;">ASSETS</a>
+				<a href="dashboard.html" class="neon-text-red" style="text-decoration: none; font-size: 0.9rem; font-weight: bold;">DASHBOARD</a>
+			</div>
+		</nav>
+	</header>
+
+    <section class="hero" id="home" style="flex-direction: column; gap: 30px;">
+        <div class="hero-logo-container" style="display: flex; justify-content: center; align-items: center;">
+            <img src="Picture/CETlogo2.png" alt="BryleTech Logo"style="height: 200px; width: auto; filter: drop-shadow(0 0 15px var(--tech-blue));"></div>
+        <div class="dashboard-panel" style="max-width: 800px; width: 90%; padding: 40px; background: rgba(0,0,0,0.5); border: 1px solid var(--glass-border); border-radius: 15px; position: relative;">
+            <div class="glow-line blue"></div>
+            <h1 class="neon-text-blue" style="font-size: 2.5rem; margin-top: 0;">Lab B - Inventroy Interface</h1>
+            <p class="tagline" style="margin: 20px 0;">Automated asset tracking and hardware health monitoring for Lab B.</p>
+            <button class="tech-btn btn-blue" onclick="location.href='login.html'">DASHBOARD</button>
+        </div>
+    </section>
+
+    <main style="padding: 100px 20px;">
+        
+        <section id="about" style="max-width: 1100px; margin: auto;">
+            <h2 class="neon-text-blue" style="text-align: center;">SYSTEM LOG: HARDWARE STATUS</h2>
+            <div class="glow-line blue"></div>
+            
+            <div class="travel-log-grid">
+                <div class="about-item">
+                    <img src="Picture/monitor.jpg" alt="Monitor Analysis">
+                    <div class="caption">
+                        <h3 class="neon-text-blue">Visual Output Array – Lab B</h3>
+                        <p>Real-time status tracking of all 24 display units. Ensuring color accuracy and pixel integrity for student engineering tasks.</p>
+                    </div>
+                </div>
+
+                <div class="about-item">
+                    <div class="caption">
+                        <h3 class="neon-text-blue">Core Processing Units</h3>
+                        <p>Inventory management of System Units. Monitoring chassis integrity and internal component verification during weekly inspections.</p>
+                    </div>
+                    <img src="Picture/systemunit.jpg" alt="System Unit">
+                </div>
+				
+				<div class="about-item">
+                    <img src="Picture/mouse.jpg" alt="Mouse">
+                    <div class="caption">
+                        <h3 class="neon-text-blue">Magic Touch Mouse</h3>
+                        <p>Inventory management of System Units. Monitoring chassis integrity and internal component verification during weekly inspections.</p>
+                    </div>
+                </div>
+				
+				<div class="about-item">
+                    <div class="caption">
+                        <h3 class="neon-text-blue">Keyboard</h3>
+                        <p>Inventory management of System Units. Monitoring chassis integrity and internal component verification during weekly inspections.</p>
+                    </div>
+                    <img src="Picture/keyboard.jpg" alt="Keyboard">
+                </div>
+            </div>
+        </section>
+
+        <section id="attractions" style="margin-top: 100px;">
+            <h2 class="neon-text-red" style="text-align: center;">PERIPHERAL COMPONENTS</h2>
+            <div class="pc-grid">
+                <div class="pc-individual-container">
+                    <div class="glow-line blue"></div>
+                    <i class="fa-solid fa-keyboard neon-text-blue" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                    <div class="neon-text-blue">Mechanical Input</div>
+                </div>
+                <div class="pc-individual-container">
+                    <div class="glow-line blue"></div>
+                    <i class="fa-solid fa-mouse neon-text-blue" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                    <div class="neon-text-blue">Optical Sensors</div>
+                </div>
+                <div class="pc-individual-container">
+                    <div class="glow-line blue"></div>
+                    <i class="fa-solid fa-plug neon-text-blue" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                    <div class="neon-text-blue">Power Modules</div>
+                </div>
+				<div class="pc-individual-container">
+					<div class="glow-line blue"></div>
+					<i class="fa-solid fa-desktop neon-text-blue" style="font-size: 3rem; margin-bottom: 10px;"></i>
+					<div class="neon-text-blue">Monitor Unit</div>
+				</div>
+
+				<div class="pc-individual-container">
+					<div class="glow-line blue"></div>
+					<i class="fa-solid fa-microchip neon-text-blue" style="font-size: 3rem; margin-bottom: 10px;"></i>
+					<div class="neon-text-blue">System Unit</div>
+				</div>
+            </div>
+        </section>
+
+        <section id="activities" style="margin-top: 100px; text-align: center;">
+            <h2 class="neon-text-blue">CORE PROTOCOLS</h2>
+            <div class="status-summary" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                <div class="stat-item"><i class="fa-solid fa-magnifying-glass"></i><br>INSPECTION</div>
+                <div class="stat-item"><i class="fa-solid fa-wrench"></i><br>MAINTENANCE</div>
+                <div class="stat-item"><i class="fa-solid fa-file-export"></i><br>REPORTING</div>
+                <div class="stat-item"><i class="fa-solid fa-shield-halved"></i><br>SECURITY</div>
+            </div>
+        </section>
+
+        <section id="contact" style="margin-top: 100px; max-width: 900px; margin-left: auto; margin-right: auto;">
+            <div class="tech-card" style="text-align: center;">
+                <div class="glow-line red"></div>
+                <h2 class="neon-text-red">ADMINISTRATOR UPLINK</h2>
+                <div class="contact-grid">
+                    <div class="stat-item"><span class="neon-text-blue">LOC.:</span> IFSU - Potia Campus</div>
+                    <div class="stat-item"><span class="neon-text-blue">LAB.:</span> Computer Lab B</div>
+                    <div class="stat-item"><span class="neon-text-blue">DEP.:</span> College of Engineering and Technology</div>
+                </div>
+                <button class="tech-btn btn-red" style="margin-top: 30px; width: 100%;" onclick="location.href='mailto:bryletech@gmail.com'">SIGNAL SUPPORT</button>
+            </div>
+        </section>
+
+    </main>
+
+	<footer class="main-footer" style="background: rgba(0,0,0,0.5); padding: 5px 0; border-top: 1px solid var(--glass-border); text-align: center;">
+		<p>© 2026 LAB B INVENTORY SYSTEM | <span class="neon-text-red">BryleTech Organization</span></p>
+	</footer>
+</body>
+</html>

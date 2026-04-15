@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab B - Control</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="tech-bg">
+    <div class="main-panel">
+        <header style="display: flex; justify-content: space-between; padding: 20px;">
+			<div class="neon-text-blue">
+				SYSTEM DATE: <input type="text" id="setupDate" value="">
+			</div>
+			
+			<div>
+				<button class="tech-btn btn-red" onclick="saveInventory()">ARCHIVE DATA</button>
+				<button class="tech-btn btn-blue" onclick="window.print()">PRINT GRID</button>
+				<button class="tech-btn btn-blue" onclick="location.href='dashboard.html'">DASHBOARD</button>
+				<button class="tech-btn btn-blue" onclick="location.href='history.html'">VIEW HISTORY</button>
+			</div>
+		</header>
+        <div class="status-summary" 
+
+		style="
+		display: grid; 
+		grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+		gap: 10px; background: rgba(0,0,0,0.3); 
+		padding: 15px; margin: 10px 20px; 
+		border: 1px solid var(--glass-border); 
+		border-radius: 8px; 
+		text-align: center;">
+		
+            <div class="stat-item"><span class="neon-text-blue">
+			TOTAL STATIONS:
+			</span> <span id="totalCount">
+			24
+			</span></div>
+			
+				<div class="stat-item">
+				<span class="neon-text-red">MONITOR ISSUE:</span> 
+				<span id="monIssueCount">0</span></div>
+			
+				<div class="stat-item">
+				<span class="neon-text-red">MOUSE ISSUE:</span> 
+				<span id="mouseIssueCount">0</span></div>
+				
+				<div class="stat-item"><span class="neon-text-red">KEYBOARD ISSUE:</span> 
+				<span id="kbdIssueCount">0</span></div>
+				
+				<div class="stat-item"><span class="neon-text-red">SYSTEM UNIT ISSUE:</span>
+				<span id="sysIssueCount">0</span></div>
+
+        </div>
+        <div id="pcGrid" class="pc-grid"></div>
+
+	</div>
+	<footer class="main-footer" style="background: rgba(0,0,0,0.5); padding: 5px 0; margin: 7px; border-top: 1px solid var(--glass-border); text-align: center;">
+		<p><span class="neon-text-blue">© 2026 LAB B INVENTORY SYSTEM</span> <span class="neon-text-white">|</span> <span class="neon-text-red">BryleTech Organization</span></p>
+	</footer>
+    <script src="script.js"></script>
+</body>
+</html>
